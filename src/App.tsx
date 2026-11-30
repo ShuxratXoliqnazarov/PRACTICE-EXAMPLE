@@ -1,7 +1,7 @@
 import { useState } from 'react'
 
 export default function App() {
-  let [count, setCount] = useState(3)
+  let [count, setCount] = useState(200)
 
   const increment = () => {
     setCount(count => count+=1)
